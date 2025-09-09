@@ -1,16 +1,27 @@
-# shopping_app
+# Shopping App
 
-A new Flutter project.
+A Flutter-based shopping application that features product listings, featured images, and hot offers fetched dynamically from network APIs. The app includes smooth loading states, responsive UI with grids and lists, and shopping cart interaction.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Fetches product data dynamically from a REST API.
+- Displays a horizontally scrollable list of featured product images.
+- Shows hot offers in a vertical list with images and descriptions.
+- Responsive grid layout for product display.
+- Loading indicators while fetching data.
+- Error handling and network timeout support.
+- Theme with purple accents and smooth user interface.
 
-A few resources to get you started if this is your first Flutter project:
+## Screenshots
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="483" height="916" alt="image" src="https://github.com/user-attachments/assets/8566b0a3-5ac8-40cf-be95-c6a4c95fb53f" />
+<img width="495" height="925" alt="image" src="https://github.com/user-attachments/assets/b6afa343-e8c4-47b9-9d59-985a133a2de0" />
+<img width="500" height="953" alt="image" src="https://github.com/user-attachments/assets/77567059-1a93-412b-8587-8350c9fbbf3c" />
+
+
+
+
+
+
+
